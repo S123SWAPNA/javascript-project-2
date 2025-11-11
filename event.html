@@ -1,0 +1,68 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event</title>
+    <style>
+        body{
+            background-color: black;
+            color:white;
+        }
+        div{
+            background-color:blue;
+              height:100px;
+              width:100px;
+             margin: 30px;
+        }
+    </style>
+</head>
+<body>
+    <h1>we are learning event right now!</h1>
+    <button id="btn1">change to dark</button>
+    <button id="btn2">change to light</button>
+
+<!-- <div onmouseover="bgChange()" onmouseleave="bgChange2()">
+    div
+</div> -->
+
+<script>
+let btn1=document.querySelector('#btn1')
+let btn2=document.querySelector('#btn2')
+
+btn1.addEventListener('click',changeToDark)
+btn2.addEventListener('mouseover',changeToLight)
+
+
+
+
+
+
+    let changeToDark= () => {
+        document.body.style.backgroundColor='black'
+        document.body.style.color='white'
+  }
+
+  let changeToLight= () => {
+    document.body.style.backgroundColor='white'
+    document.body.style.color='black'
+  }
+
+  let bgChange = () =>{
+    let div =document.querySelector('div')
+    div.style.backgroundColor ='yellow'
+  }
+  let bgChange2 = () =>{
+    let div =document.querySelector('div')
+    div.style.backgroundColor ='blue'
+  }
+
+
+
+
+</script>
+
+
+
+</body>
+</html> -->
